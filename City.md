@@ -17,6 +17,8 @@ The Mayor of a City can perform the following tasks in their City:
 - Build anywhere within the City
 - Freely create Plots
 - Manage any Plot
+- Ban and Pardon Citizens from the City
+- Delete the City
 
 ## Deputies
 A City may have any number of Deputies. Deputies are Citizens with partial mayoral ability and assist the Mayor with City management.
