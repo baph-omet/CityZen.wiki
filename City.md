@@ -12,6 +12,8 @@ The Mayor of a City can perform the following tasks in their City:
 - Appoint a new Mayor
 - Change any City property with the `/city set ...` command
 - Promote and Demote Deputies
+- Change the City's Exclusion policy
+- Manage the City's Exclusion list
 - Respond to join requests
 - Evict Citizens
 - Build anywhere within the City
@@ -25,6 +27,8 @@ A City may have any number of Deputies. Deputies are Citizens with partial mayor
 
 ### Abilities
 A Deputy of a City can perform the following tasks in their City:
+- Change the City's Exclusion policy
+- Manage the City's Exclusion list
 - Respond to join requests
 - Evict Citizens
 - Build anywhere within the City
