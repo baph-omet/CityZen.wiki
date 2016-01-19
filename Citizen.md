@@ -8,6 +8,7 @@ Any Citizen can perform the following actions:
 * Join a City
 * Accrue Reputation and earn Rewards
 * Create a City
+* View alerts
 
 Any Citizen affiliated with a City can perform the following actions (may be subject to City restrictions):
 * Leave their City
