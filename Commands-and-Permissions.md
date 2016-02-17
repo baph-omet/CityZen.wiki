@@ -27,8 +27,6 @@ By default, the following commands are contained in the `cityzen.user` permissio
 |:--------:|------------|---------|:-----------:|:----------:|
 | **Basic** | _None_ | `/cityzen` | Show basic plugin info | _None_|
 | **Basic** | _None_ | `/cityzen help (category)` | Show all useable commands by category | _None_|
-| **Basic** | `cityzen.reload` | `/cityzen reload` | Reload config files from disk | _None_|
-| **Basic** | `cityzen.save` | `/cityzen save` | Save changes to config files | _None_|
 | **Basic** | `cityzen.reputation` | `/reputation` | Show your reputation | _None_|
 | **Basic** | `cityzen.passport` | `/passport` | Show all your Citizen data | _None_|
 | **Basic** | _None_ | `/alert` | Show all your pending alerts and dismisses them | _None_|
@@ -104,6 +102,8 @@ The following commands are admin-only commands. By default, these commands are e
 
 | Category | Permission | Command | Description | Restriction|
 |:--------:|------------|---------|:-----------:|:----------:|
+| **Basic** | `cityzen.reload` | `/cityzen reload` | Reload config files from disk | _None_|
+| **Basic** | `cityzen.save` | `/cityzen save` | Save changes to config files | _None_|
 | **Basic** | `cityzen.reputation.others` | `/reputation (Citizen)` | Show the reputation of the specified Citizen | _None_|
 | **Basic** | `cityzen.passport.others` | `/passport (Citizen)` | Show all the Citizen data for the specified Citizen | _None_|
 | **City** | `cityzen.city.visitors.others` | `/city visitors <City>` | Show which players are currently located inside the specified City | _None_|
