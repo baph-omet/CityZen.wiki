@@ -1,6 +1,7 @@
 When reporting issues with this plugin, it's important that you provide me with critical info so that I don't have to repeatedly ask for various things. Also, the more specific you can be, the easier and faster I can fix your issue.
 
 So when reporting issues, please include the following info:
+* What version of the plugin and Bukkit/Spigot are you using? (Specific version numbers are best)
 * What you were doing when the issue occurred (i.e. which command you were using, etc.):
 * What were you expecting to happen and what actually happened:
 * What message did the plugin give you, if any: 
