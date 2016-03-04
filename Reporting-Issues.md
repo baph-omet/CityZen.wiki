@@ -1,4 +1,5 @@
 When reporting issues with this plugin, it's important that you provide me with critical info so that I don't have to repeatedly ask for various things. Also, the more specific you can be, the easier and faster I can fix your issue.
+Please report each issue or suggestion separately so that I can label and discuss them accordingly.
 
 So when reporting issues, please include the following info:
 * What version of the plugin and Bukkit/Spigot are you using? (Specific version numbers are best)
