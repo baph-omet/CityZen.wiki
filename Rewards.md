@@ -6,7 +6,7 @@ At their core, a reward is simply a command run when a Citizen or City's maximum
 ## Properties
 Each reward has the following properties that can be set on creation via command or edited at any time in `rewards.yml`.
 * `ID` - A unique number starting at 0 that identifies this reward.
-* `type` - Either `p` for Citizen (player) rewards or `c` for Citizen rewards
+* `type` - Either `p` for Citizen (player) rewards or `c` for City rewards
 * `initialRep` - When a Citizen or City's max reputation (depending on the type) reaches this value, the reward will be distributed. Should be greater than 0 in most cases.
 * `intervalRep` - If this is set greater than 0, this reward will be given once every time a target's reputation reaches a certain interval past the initial reputation. For example, if initialRep is 200 and intervalRep is 50, targets will get the reward at 200 rep, 250 rep, 300 rep, 350 rep, etc. If you don't want this reward to ever repeat, just set this value to 0 or less.
 * `isBroadcast` - Boolean value, determines whether or not this reward's message is broadcast to the entire server when distributed. Set to `true` to enable broadcasting and `false` to only send the message to the target. For Cities, the target is each resident.
