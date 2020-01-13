@@ -11,7 +11,7 @@ Before you begin creating your plot, you'll need to meet the following requireme
 
 3. Your City must not be at maximum Plot Density. All Cities on the server must abide by the `plotDensity` property in `config.yml`. This property defines the maximum number of plots a City can have per Citizen. The default value is `2.0`, meaning all cities can have a maximum of 2 plots per citizen, on average. For example, if a city has 7 Citizens, there could be no more than 14 plots in the city. It's up to City officials to help keep plot counts balanced between players.
 
-4. Your City must have **OpenPlotting** enabled. If this property is enabled, any Citizen in the City can place plots, however if it disabled, only city officials can place plots. If you are a City Official, ignore this requirement.
+4. Your City must have **OpenPlotting** enabled. If this property is enabled, any Citizen in the City can place plots, however if it is disabled, only city officials can place plots. If you are a City Official, ignore this requirement.
 
 ## Plot Requirements
 There are certain restrictions for Plots that must be met for one to be created, in addition to the above requirements.
