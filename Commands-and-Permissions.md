@@ -32,7 +32,7 @@ By default, the following commands are contained in the `cityzen.user` permissio
 | **Basic** | _None_ | `/alert` | Show all your pending alerts and dismisses them | _None_|
 | **City** | `cityzen.city.list` | `/city list` | List all cities that exist on this server | _None_|
 | **City** | `cityzen.city.info` | `/city info (city)` | Show detailed information on the specified City | _None_|
-| **City** | `cityzen.city.top` | `/city top (number) (reputation | citizens | age)` | Show top Cities with the specified criteria | _None_|
+| **City** | `cityzen.city.top` | `/city top (number) (reputation \| citizens \| age)` | Show top Cities with the specified criteria | _None_|
 | **City** | `cityzen.city.visitors` | `/city visitors` | Show which players are currently located in your City | _None_|
 | **City** | `cityzen.city.create` | `/city create <name>` | Found a new City | _None_|
 | **City** | `cityzen.city.join` | `/city join <city>` | Join the specified City | _None_|
@@ -53,16 +53,16 @@ By default, the following commands are contained in the `cityzen.user` permissio
 | **City Set** | `cityzen.city.set` | `/city set color <colorCode>` | Set a new color for the name of your City | Must be a Mayor|
 | **City Set** | `cityzen.city.set` | `/city set maxPlotSize <size>` | Set the new max plot size for your City | Must be a Mayor|
 | **City Set** | `cityzen.city.set` | `/city set minPlotSize <size>` | Set the new min plot size for your City | Must be a Mayor|
-| **City Set** | `cityzen.city.set` | `/city set freeJoin <true | false>` | Set whether or not any player can join your City | Must be a Mayor|
-| **City Set** | `cityzen.city.set` | `/city set openPlotting <true | false>` | Set whether or not any Citizen of your City can create Plots | Must be a Mayor|
-| **City Set** | `cityzen.city.set` | `/city set wipePlots <true | false>` | Toggle automatically wiping Plots in this City | Must be a Mayor|
+| **City Set** | `cityzen.city.set` | `/city set freeJoin <true \| false>` | Set whether or not any player can join your City | Must be a Mayor|
+| **City Set** | `cityzen.city.set` | `/city set openPlotting <true \| false>` | Set whether or not any Citizen of your City can create Plots | Must be a Mayor|
+| **City Set** | `cityzen.city.set` | `/city set wipePlots <true \| false>` | Toggle automatically wiping Plots in this City | Must be a Mayor|
 | **City Set** | `cityzen.city.set` | `/city set mayor <Citizen>` | Change the Mayor of your City to a new Citizen | Must be a Mayor|
 | **City Set** | `cityzen.city.set` | `/city set protection <level>` | Sets protection level of Plot buffers in your City | Must be a Mayor|
-| **City Exclusion** | `cityzen.city.exclusion.mode` | `/city exclusion mode <blacklist | whitelist | none>` | Set the block exclusion mode of your City | Must be a Mayor|
+| **City Exclusion** | `cityzen.city.exclusion.mode` | `/city exclusion mode <blacklist \| whitelist \| none>` | Set the block exclusion mode of your City | Must be a Mayor|
 | **City Exclusion** | `cityzen.city.exclusion.add` | `/city exclusion add <material>` | Add a material to the exclusion list for your City | Must be a Mayor|
 | **City Exclusion** | `cityzen.city.exclusion.remove` | `/city exclusion remove <material>` | Remove a material from the exclusion list for your City | Must be a Mayor|
 | **City Exclusion** | `cityzen.city.exclusion.list` | `/city exclusion list` | List all excluded materials for your City | _None_|
-| **Citizen** | `cityzen.citizen.top` | `/citizen top (number) (reputation | age) (City)` | List top Citizens with the specified criteria | _None_|
+| **Citizen** | `cityzen.citizen.top` | `/citizen top (number) (reputation \| age) (City)` | List top Citizens with the specified criteria | _None_|
 | **Citizen** | `cityzen.citizen.list` | `/citizen list` | Show a list of Citizens of your City | _None_|
 | **Plot** | `cityzen.plot.info` | `/plot info` | Show information about the Plot in which you're standing | _None_|
 | **Plot** | `cityzen.plot.select` | `/plot select` | Toggle Plot selection mode | _None_|
@@ -111,12 +111,12 @@ The following commands are admin-only commands. By default, these commands are e
 | **City Set** | `cityzen.city.set.others` | `/city set color <colorCode> <City>` | Set a new color for the name of the specified City | _None_|
 | **City Set** | `cityzen.city.set.others` | `/city set maxPlotSize <size> <City>` | Set the new max plot size for the specified City | _None_|
 | **City Set** | `cityzen.city.set.others` | `/city set minPlotSize <size> <City>` | Set the new min plot size for the specified City | _None_|
-| **City Set** | `cityzen.city.set.others` | `/city set freeJoin <true | false> <City>` | Set whether or not any player can join the selected City | _None_|
-| **City Set** | `cityzen.city.set.others` | `/city set openPlotting <true | false> <City>` | Set whether or not any Citizen of the specified City can create Plots | _None_|
-| **City Set** | `cityzen.city.set.others` | `/city set wipePlots <true | false> <City>` | Toggle automatically wiping Plots in the specified City | _None_|
+| **City Set** | `cityzen.city.set.others` | `/city set freeJoin <true \| false> <City>` | Set whether or not any player can join the selected City | _None_|
+| **City Set** | `cityzen.city.set.others` | `/city set openPlotting <true \| false> <City>` | Set whether or not any Citizen of the specified City can create Plots | _None_|
+| **City Set** | `cityzen.city.set.others` | `/city set wipePlots <true \| false> <City>` | Toggle automatically wiping Plots in the specified City | _None_|
 | **City Set** | `cityzen.city.set.others` | `/city set mayor <Citizen> <City>` | Change the Mayor of the specified City to a new Citizen | _None_|
 | **City Set** | `cityzen.city.set.others` | `/city set protection <level> <City>` | Sets protection level of Plot buffers in the specified City | _None_|
-| **City Exclusion** | `cityzen.city.exclusion.mode.others` | `/city exclusion mode <blacklist | whitelist | none> <City>` | Set the block exclusion mode of the specified City | _None_|
+| **City Exclusion** | `cityzen.city.exclusion.mode.others` | `/city exclusion mode <blacklist \| whitelist \| none> <City>` | Set the block exclusion mode of the specified City | _None_|
 | **City Exclusion** | `cityzen.city.exclusion.add.others` | `/city exclusion add <material> <City>` | Add a material to the exclusion list for the specified City | _None_|
 | **City Exclusion** | `cityzen.city.exclusion.remove.others` | `/city exclusion remove <material> <City>` | Remove a material from the exclusion list for your City | _None_|
 | **City Exclusion** | `cityzen.city.exclusion.list.others` | `/city exclusion list <City>` | List all excluded materials for the specified City | _None_|
@@ -134,7 +134,7 @@ The following commands are admin-only commands. By default, these commands are e
 | **Plot Management** | `cityzen.plot.modifyowners.others` | `/plot addowner <Citizen>` | Set owner of any Plot | _None_|
 | **Plot Management** | `cityzen.plot.modifyowners.others` | `/plot removeowner <Citizen>` | Remove owner of any Plot | _None_|
 | **Plot Management** | `cityzen.plot.setprotection.others` | `/plot setprotection <level>` | Set the protection level of any Plot | _None_|
-| **Rewards** | `cityzen.rewards.list.others` | `/cityzen rewards list (Citizen | City)` | Show all rewards earned by a certain Citizen or City | _None_|
-| **Rewards** | `cityzen.rewards.add` | `/cityzen rewards add <Citizen | City> <initialRep> <intervalRep> <isBroadcast> <command...>` | Add a new reward. | _None_|
+| **Rewards** | `cityzen.rewards.list.others` | `/cityzen rewards list (Citizen \| City)` | Show all rewards earned by a certain Citizen or City | _None_|
+| **Rewards** | `cityzen.rewards.add` | `/cityzen rewards add <Citizen \| City> <initialRep> <intervalRep> <isBroadcast> <command...>` | Add a new reward. | _None_|
 | **Rewards** | `cityzen.rewards.message` | `/cityzen rewards message <index> <message...>` | Set a message to be broadcast when a reward is disbursed. | _None_|
 | **Rewards** | `cityzen.rewards.remove` | `/cityzen rewards remove <index>` | Remove a specified reward | _None_|
