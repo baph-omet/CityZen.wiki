@@ -25,7 +25,7 @@ The way these work is that when the command or message is sent, these variables 
 
 Messages can also include their own color/formatting codes if you want to make them look pretty. By default, they are displayed as plain white, so you are encouraged to set up your reward messages as you see fit.
 
-It is important to note that in `rewards.yml` the information for each reward is stored as one long string separated by semicolons. **Under no circumstances** should you use a semicolon in any part of your reward or it will be read as invalid.
+It is important to note that in `rewards.yml` the information for each reward is stored as one long string separated by semicolons `;`. **Under no circumstances** should you use a semicolon in any part of your reward or it will be read as invalid.
 
 ## Worlds
 Rewards can only be sent to players in allowed worlds. In `rewards.yml`, a list of world names can be specified where players can receive rewards. If a player is not in one of these worlds when they reach the reputation required for a reward, the reward will be saved and given to them when they enter a valid world.
