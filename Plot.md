@@ -1,4 +1,4 @@
-A **Plot** is a protected area of land that belongs to a City. Plots are owned by Citizens and define the physical area of the City.
+A **Plot** is a protected area of land that belongs to a City. Plots are owned by Citizens and define the physical area of the City. They have configurable properties that can be edited by their owner or city officials.
 
 # Description
 A Plot is a rectangular area in the XZ plane that includes the entire build height in that area. All the area inside the Plot is protected from interference from other players.
