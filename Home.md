@@ -3,7 +3,7 @@
 # CityZen Wiki
 Welcome to the Wiki for CityZen! This wiki will get you up to speed with Cities, Citizens, Reputation, Rewards, and more. You'll be starting your first City in no time!
 
-If you have found a bug or would like to request a feature, please see our (Issues page)[https://github.com/iamvishnu-media/CityZen/issues].
+If you have found a bug or would like to request a feature, please see our [Issues page](https://github.com/iamvishnu-media/CityZen/issues).
 
 ## Topics
 * [Citizens](https://github.com/griffenx/CityZen/wiki/Citizen)
