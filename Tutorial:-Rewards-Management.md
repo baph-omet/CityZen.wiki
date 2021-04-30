@@ -28,7 +28,7 @@ Where `<rewardID>` is the ID number of the reward you just created (use the list
 Rewards can be easily deleted with the command `/cityzen reward delete <rewardID>` where `<rewardID>` is the ID number of the reward you want to delete. You can find ID numbers with the list command.
 
 # Reward Config
-Alternatively, you can manage rewards by editing the `rewards.yml` file. This is more for advanced users, as it offers more direct control over each reward, however it's much easier to break something if you don't know what you're doing. Rewards in this file are listed in the `rewards` section in the format `id;type;initialRep;intervalRep;isBroadcast;command;message` where each of the properties is separated by a semicolon.
+Alternatively, you can manage rewards by editing the `rewards.yml` file. This is more for advanced users, as it offers more direct control over each reward, however it's much easier to break something if you don't know what you're doing. Rewards in this file are listed in the `rewards` section in the format `id;type;initialRep;intervalRep;isBroadcast;command;message` where each of the properties is separated by a semicolon. Do not use semicolons in your reward variables, as this will make the reward invalid!
 
 
 ## Management
