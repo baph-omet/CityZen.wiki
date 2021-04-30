@@ -1,5 +1,5 @@
 # Description
-A **Citizen** is any player on the server who has a Citizen record (stored in `citizens.yml`). Citizens may be affiliated with up to one City, however a Citizen without a City (sometimes called a Nomad) is perfectly valid, however they may have reduced features.
+A **Citizen** is any player on the server who has a Citizen record (stored in `citizens.yml`). Citizens may be affiliated with up to one City, however a Citizen without a City is perfectly valid, however they may have reduced features.
 
 # Abilities
 Any Citizen can perform the following actions:
