@@ -15,7 +15,7 @@ Reputation is also modified through the following first-party events:
 * Leaving a City (default: -25%)
 * Evicted from from a City (default: -50%)
 
-These values can all be changed by the server owner in `config.yml`.
+These are only the default values, and can be changed by the server owner in `config.yml`.
 
 #### Default
 The default reputation for Citizens can be modified in `config.yml`, and the default starting reputation is 0. The server can set a maximum value for reputation, and by default this is 1,000,000,000,000,000 (1 quadrillion). Make sure to scale your reputation system responsibly so that players can safely stay under the max value at all times.
